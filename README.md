@@ -8,7 +8,7 @@ Let N(G,r) be the Čech complex of a graph G at scale r. For the hypercube graph
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24570474)): the paper.
 - `code/check_face_retractions.py`: for every coordinate p-face of Q_n in fourteen cases (p,n) with n <= 6, checks that the corrected retraction is simplicial on the maximal generators of Adams-Shukla-Singh Lemma 2.2, restricts to the projection on its own face, and sends every other face into one simplex; the plain clamp is run as a control and fails the last test. At even scales it also runs `even_rand`, which flips a randomly chosen coordinate of each odd word instead of the first one (the proof allows any single coordinate); the first lines of the output check that N(Q_p,r) is not a simplex while N(Q_(p-1),r) is. Run `python3 check_face_retractions.py`; standard library only, under a minute.
 - `check_output.txt`: the output of that run.
 - `SHA256SUMS`: sha256 of each file above.
